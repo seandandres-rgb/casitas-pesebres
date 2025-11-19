@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesebres con Alma - Casitas Navideñas Artesanales</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Pesebres con Alma</div>
+        <nav>
+            <a href="#productos">Colecciones</a>
+            <a href="#historia">Nuestra Historia</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <h1>Artesanía que Ilumina la Navidad</h1>
+            <p>Descubra nuestras casitas de pesebre únicas, hechas a mano con dedicación y amor familiar.</p>
+            <a href="#productos" class="btn-principal">Ver Colección de 4 Tamaños</a>
+        </section>
+
+        <section id="productos" class="productos">
+            <h2>Colección Exclusiva</h2>
+            <div class="galeria-productos">
+                
+                <div class="producto-card" data-size="mini">
+                    <img src="mini.jpg" alt="Casita de Pesebre Tamaño Mini" style="width:100%; height:auto;">
+                    <h3>Modelo "Estrella" (Mini)</h3>
+                    <p>Ideal para espacios pequeños. Alto detalle.</p>
+                    <button onclick="mostrarDetalle('mini')">Ver Detalles</button>
+                </div>
+                
+                <div class="producto-card" data-size="mediano">
+                    <img src="mediana.jpg" alt="Casita de Pesebre Tamaño Mediano" style="width:100%; height:auto;">
+                    <h3>Modelo "Belén" (Mediano)</h3>
+                    <p>El clásico que no puede faltar.</p>
+                    <button onclick="mostrarDetalle('mediano')">Ver Detalles</button>
+                </div>
+                
+                <div class="producto-card" data-size="grande">
+                    <img src="grande.jpg" alt="Casita de Pesebre Tamaño Grande" style="width:100%; height:auto;">
+                    <h3>Modelo "Jerusalén" (Grande)</h3>
+                    <p>Una pieza central para pesebres grandes y tradicionales.</p>
+                    <button onclick="mostrarDetalle('grande')">Ver Detalles</button>
+                </div>
+                
+                <div class="producto-card" data-size="deluxe">
+                    <img src="deluxe.jpg" alt="Casita de Pesebre Tamaño Deluxe" style="width:100%; height:auto;">
+                    <h3>Modelo "Epifanía" (Deluxe)</h3>
+                    <p>Máximo nivel de detalle y tamaño imponente. Edición limitada.</p>
+                    <button onclick="mostrarDetalle('deluxe')">Ver Detalles</button>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="historia" class="historia">
+            <h2>Nuestra Historia: Hecho con Amor Familiar</h2>
+            <p>Cada pieza es creada en nuestra casa, reflejando la tradición. Su compra nos ayuda a sostener a nuestra familia y a mantener viva la artesanía.</p>
+            <div class="resaltado-cifras">
+                <span id="contador-piezas">0</span>
+                <p>Piezas únicas creadas este año</p>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <h2>Haga su Pedido Artesanal</h2>
+            <p>Cuéntenos qué tamaño de casita desea (Mini, Mediano, Grande o Deluxe) y le responderemos con la cotización en menos de 24 horas. ¡Gracias por apoyar la artesanía familiar!</p>
+
+            <form id="formulario-pedido">
+                <div class="input-grupo">
+                    <label for="nombre">Su Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+                
+                <div class="input-grupo">
+                    <label for="email">Su Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="input-grupo">
+                    <label for="pedido">Detalle de su Pedido (Tamaño, Cantidad):</label>
+                    <textarea id="pedido" name="pedido" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="btn-principal">Enviar Pedido por Email</button>
+            </form>
+            <p id="mensaje-envio" style="margin-top: 15px; color: #900; font-weight: bold;"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Pesebres con Alma. Artesanía que Sostiene un Sueño.</p>
+    </footer>
+
+    <script src="interactividad.js"></script>
+</body>
+</html>

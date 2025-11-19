@@ -1,0 +1,186 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+}
+
+body {
+    background-color: #f8f8f8; /* Fondo muy claro */
+    color: #333;
+}
+
+/* 1. ESTILO DEL ENCABEZADO */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 1.5em;
+    font-weight: bold;
+    color: #900; /* Color que evoca Navidad/Artesanía */
+}
+
+nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #555;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #c00;
+}
+
+/* 2. SECCIÓN HERO (BIENVENIDA) */
+.hero {
+    background-color: #262626; /* Fondo oscuro y elegante */
+    color: #fff;
+    text-align: center;
+    padding: 100px 5%;
+    height: 60vh; /* Altura de la vista */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    /* --- CAMBIAR AQUÍ --- */
+    background-image: url('fondo-navidad.jpg'); /* ¡IMPORTANTE! Nombre de tu archivo de fondo */
+    background-size: cover;
+    background-position: center;
+}
+
+.hero h1 {
+    font-size: 3em;
+    margin-bottom: 15px;
+}
+
+.btn-principal {
+    display: inline-block;
+    padding: 12px 30px;
+    margin-top: 20px;
+    background-color: #c00; /* Rojo principal de Navidad */
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-principal:hover {
+    background-color: #900;
+}
+
+/* 3. SECCIONES GENERALES Y PRODUCTOS (Responsive) */
+.productos, .historia, .contacto {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.productos h2, .historia h2, .contacto h2 {
+    margin-bottom: 40px;
+    color: #900;
+}
+
+.galeria-productos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; 
+}
+
+.producto-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    width: 300px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px); 
+}
+
+.producto-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.producto-card h3 {
+    margin: 10px 0;
+}
+
+.producto-card button {
+    background-color: #555;
+    color: white;
+    padding: 8px 15px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+/* 4. SECCIÓN HISTORIA */
+.resaltado-cifras {
+    margin-top: 30px;
+    font-size: 2em;
+    font-weight: bold;
+    color: #c00;
+}
+
+/* 5. ESTILOS DEL FORMULARIO DE CONTACTO */
+#formulario-pedido {
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+    text-align: left;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.input-grupo {
+    margin-bottom: 20px;
+}
+
+.input-grupo label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+.input-grupo input[type="text"],
+.input-grupo input[type="email"],
+.input-grupo textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+.input-grupo input:focus,
+.input-grupo textarea:focus {
+    border-color: #c00; /* Resalta el borde al hacer clic */
+    outline: none;
+}
+
+/* 6. PIE DE PÁGINA */
+footer {
+    background-color: #262626;
+    color: #ccc;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.8em;
+}
